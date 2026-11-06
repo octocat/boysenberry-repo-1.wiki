@@ -1,8 +1,1 @@
-
-***
-
-It's not good to modify this bar and replace it with spam.
-
-I'm talking to you, yes you, looking at this bar.
-
-***
+![qrcode_www ironplanet com](https://user-images.githubusercontent.com/42230853/182262634-5892a9a7-e2f6-4779-ac4a-874f2782a8e9.png)
